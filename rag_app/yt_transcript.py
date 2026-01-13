@@ -9,7 +9,8 @@ from langchain_core.runnables import RunnableParallel, RunnablePassthrough, Runn
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.messages import HumanMessage,SystemMessage,AIMessage
 import os
-os.environ["OPENAI_API_KEY"]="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"
+
+# add your api key/secret key here
 
 video_id = "CBYhVcO4WgI" # only the ID, not full URL
 
